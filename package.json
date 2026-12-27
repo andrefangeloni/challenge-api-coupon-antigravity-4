@@ -1,0 +1,23 @@
+{
+  "name": "sistema-cupons-api",
+  "version": "1.0.0",
+  "description": "API REST em Node + TypeScript + Fastify + SQLite para sistema de cupons de desconto",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "fastify": "^5.12.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
